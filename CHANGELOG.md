@@ -3,10 +3,13 @@ All notable changes to this project are documented here.
 
 ---
 
-## [Unreleased]
+## [1.3.6] - 2026-12-24
+
+### ✨ Improved
+- **Windows Bundle** — Updated bundled PHP from 8.3.31 to 8.3.38, which includes security fixes
 
 ### 🔧 Fixed
-- **`hotspot/users.php`**: Fixed the Users page reloading endlessly when the router has no hotspot users. The redirect to "all users" now only runs when a profile, comment or expiry filter returns no results
+- **`hotspot/users.php`** — Fixed the Users page reloading endlessly when the router has no hotspot users. The redirect to "all users" now only runs when a profile, comment or expiry filter returns no results
 
 ---
 
