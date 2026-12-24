@@ -3,6 +3,13 @@ All notable changes to this project are documented here.
 
 ---
 
+## [Unreleased]
+
+### 🔧 Fixed
+- **`hotspot/users.php`**: Fixed the Users page reloading endlessly when the router has no hotspot users. The redirect to "all users" now only runs when a profile, comment or expiry filter returns no results
+
+---
+
 ## [1.3.5] - 2026-11-01
 
 ### 🔧 Fixed
