@@ -111,6 +111,8 @@ if (!isset($_SESSION["mikhmon"])) {
 }
 ?>
     
+<div id="update-notice" style="display:none" data-current="<?= htmlspecialchars($_SESSION['v']); ?>"></div>
+<script src="./js/update-check.js"></script>
 <div id="reloadHome">
 
     <div id="r_1" class="row">

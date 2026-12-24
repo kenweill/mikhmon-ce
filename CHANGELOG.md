@@ -3,6 +3,17 @@ All notable changes to this project are documented here.
 
 ---
 
+## [Unreleased]
+
+> **In testing, not yet released. For normal use, download the latest release instead.**
+
+### ✨ Added
+- **Update notification** — The dashboard now shows a notice when a newer MikhMon CE release is available, with a link to it. It can be hidden until the next version
+- **About page** — Shows whether your installed version is up to date
+- The check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
+
+---
+
 ## [1.3.6] - 2026-12-24
 
 ### ✨ Improved

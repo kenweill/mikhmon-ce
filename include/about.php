@@ -23,6 +23,8 @@ if (!isset($_SESSION["mikhmon"])) {
       </div>
       <div class="card-body">
         <h3>MikhMon CE v<?= $_SESSION['v']; ?></h3>
+        <div id="update-notice" data-mode="about" data-current="<?= htmlspecialchars($_SESSION['v']); ?>"></div>
+        <script src="./js/update-check.js"></script>
         <p>
           MikhMon CE (Community Edition) is a free, open-source community fork of MikhMon,
           updated for compatibility with RouterOS 6 &amp; 7 and PHP 8.x.
@@ -34,6 +36,7 @@ if (!isset($_SESSION["mikhmon"])) {
           <li>Licence : <a href="https://github.com/laksa19/mikhmonv3/blob/master/LICENSE" target="_blank">GPLv2</a></li>
           <li>Original MikhMon : <a href="https://github.com/laksa19/mikhmonv3" target="_blank">github.com/laksa19/mikhmonv3</a></li>
           <li>ROS7 community workaround : <a href="https://www.youtube.com/c/VanzJTutorials" target="_blank">Vanz J Tutorials</a></li>
+          <li>MikhMon CE Website : <a href="https://mikhmonce.com" target="_blank">mikhmonce.com</a></li>
           <li>MikhMon CE GitHub : <a href="https://github.com/kenweill/mikhmon-ce" target="_blank">github.com/kenweill/mikhmon-ce</a></li>
           <li>API Class : <a href="https://github.com/BenMenking/routeros-api" target="_blank">routeros-api</a></li>
         </ul>
