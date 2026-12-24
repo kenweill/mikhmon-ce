@@ -11,7 +11,7 @@
 | Component | Supported |
 |---|---|
 | RouterOS 6.x (up to 6.49.x) | Yes |
-| RouterOS 7.x (7.9+, including LTS 7.20.x) | Yes (theoretical - community testing needed) |
+| RouterOS 7.x (7.9+) | Yes (theoretical - community testing needed) |
 | PHP 8.0 - 8.5+ | Yes |
 
 ---
