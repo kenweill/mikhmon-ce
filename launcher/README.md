@@ -69,7 +69,7 @@ MikhMonCE-Windows\
 
 ## 🐘 PHP Setup
 
-The Windows Bundle ships with **PHP 8.3.31 VS16 x64 Non Thread Safe** — no download needed if you're using the bundle.
+The Windows Bundle ships with **PHP 8.3.38 VS16 x64 Non Thread Safe** — no download needed if you're using the bundle.
 
 If you're setting up manually:
 
