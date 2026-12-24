@@ -12,7 +12,7 @@
 |---|---|
 | RouterOS 6.x (up to 6.49.x) | Yes |
 | RouterOS 7.x (7.9+) | Yes (please report any bugs) |
-| PHP 8.0 - 8.5+ | Yes |
+| PHP 8.0 - 8.5 | Yes (tested on 8.3) |
 
 ---
 
