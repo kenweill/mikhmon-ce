@@ -184,6 +184,7 @@ All obfuscated JavaScript has been fully removed and replaced with clean, readab
 | ⏳ | RouterOS 7.x real-world testing and verification |
 | 🔲 | Version check system pointing to MikhMon CE GitHub releases |
 | 🔲 | Auto-update feature for easier upgrades |
+| 🔲 | Stronger password storage (hashed admin password, per-install key for router passwords) |
 
 ---
 
