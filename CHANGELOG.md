@@ -13,6 +13,10 @@ All notable changes to this project are documented here.
 - **Dashboard** — Shows the PHP version of the server MikhMon is running on
 - The check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
 
+### ✨ Improved
+- **Dashboard** — Uptime is shown in a shorter, readable format such as 3d 5h 12m, the same before and after auto-refresh
+- **Dashboard** — Router date and time are shown as December 29, 2026 1:03 AM
+
 ---
 
 ## [1.3.6] - 2026-12-24

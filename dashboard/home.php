@@ -132,8 +132,8 @@ if (!isset($_SESSION["mikhmon"])) {
               <div class="box-group-area">
                 <span ><?= $_system_date_time ?><br>
                     <?php 
-                    echo ucfirst($clock['date']) . " " . $clock['time'] . "<br>
-                    ".$_uptime." : " . mikhmon_format_uptime($resource['uptime']);
+                    echo mikhmon_clock_display($clock['date'], $clock['time']) . "<br>
+                    ".$_uptime." : " . mikhmon_uptime_short($resource['uptime']);
                     $_SESSION[$session.'sdate'] = $clock['date'];
                     ?>
                 </span>

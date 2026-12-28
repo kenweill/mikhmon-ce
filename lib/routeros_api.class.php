@@ -753,6 +753,31 @@ function mikhmon_format_uptime($uptime) {
 }
 
 /**
+ * Short uptime for the dashboard, e.g. "3d 5h 12m" - ROS6 & ROS7 compatible
+ */
+function mikhmon_uptime_short($uptime) {
+    $secs = (int)mikhmon_duration_to_seconds($uptime);
+    $d = intdiv($secs, 86400);
+    $h = intdiv($secs % 86400, 3600);
+    $m = intdiv($secs % 3600, 60);
+    if ($d > 0) return $d . "d " . $h . "h " . $m . "m";
+    if ($h > 0) return $h . "h " . $m . "m";
+    return $m . "m";
+}
+
+/**
+ * Readable router date and time, e.g. "December 29, 2026 1:03 AM"
+ * Accepts ROS6 (dec/29/2026) and ROS7 (2026-12-29) dates
+ */
+function mikhmon_clock_display($date, $time) {
+    foreach (array('Y-m-d H:i:s', 'M/d/Y H:i:s') as $format) {
+        $dt = DateTime::createFromFormat($format, $date . ' ' . $time);
+        if ($dt) return $dt->format('F j, Y g:i A');
+    }
+    return ucfirst($date) . ' ' . $time;
+}
+
+/**
  * Get ROS7-compatible on-login script for hotspot profile
  * This replaces the old scheduler-based approach that broke in ROS7
  * Works with both ROS6 and ROS7
