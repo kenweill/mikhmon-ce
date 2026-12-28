@@ -65,27 +65,12 @@
       return;
     }
     if (!isNewer(latest, current)) {
-      if (onAbout) box.textContent = 'You have the latest version.';
       return;
     }
     var name = 'v' + latest.join('.');
-    if (!onAbout && read('mikhmonce_dismissed') === name) return;
 
     box.textContent = '\uD83D\uDD14 MikhMon CE ' + name + ' is available (you have v' + current.join('.') + ').';
     box.appendChild(link(tag));
     box.style.cssText = 'display:block;background:#0066cc;color:#fff;padding:10px 14px;border-radius:4px;margin:0 0 10px';
-
-    if (!onAbout) {
-      var x = document.createElement('button');
-      x.type = 'button';
-      x.textContent = '\u2715';
-      x.title = 'Hide until the next version';
-      x.style.cssText = 'float:right;background:none;border:0;color:inherit;cursor:pointer;font-size:16px';
-      x.onclick = function () {
-        write('mikhmonce_dismissed', name);
-        box.style.display = 'none';
-      };
-      box.insertBefore(x, box.firstChild);
-    }
   });
 })();
