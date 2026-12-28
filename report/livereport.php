@@ -121,8 +121,8 @@ include('../lang/'.$langid.'.php');
                             $_SESSION[$session.'mincome'] = $mincome;
                           }
                             echo $_income."<br/>" . "
-                          ".$_today." " . $TotalRHr . "vcr : " . $currency . " " . $dincome . "<br/>
-                          ".$_this_month." " . $TotalRBl . "vcr : " . $currency . " " . $mincome;
+                          ".$_today." (" . (int)$TotalRHr . " sold) : " . $currency . " " . $dincome . "<br/>
+                          ".$_this_month." (" . (int)$TotalRBl . " sold) : " . $currency . " " . $mincome;
                           ?>
                         </div>
                     </span>
