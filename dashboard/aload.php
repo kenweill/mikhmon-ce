@@ -85,7 +85,8 @@ include('../lang/'.$langid.'.php');
                     <?php
                     echo $_board_name." : " . $resource['board-name'] . "<br/>
                     ".$_model." : " . $routerboard['model'] . "<br/>
-                    Router OS : " . $resource['version'];
+                    Router OS : " . $resource['version'] . "<br/>
+                    Server PHP : " . PHP_VERSION;
                     ?>
                 </span>
               </div>

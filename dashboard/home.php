@@ -113,6 +113,15 @@ if (!isset($_SESSION["mikhmon"])) {
     
 <div id="update-notice" style="display:none" data-current="<?= htmlspecialchars($_SESSION['v']); ?>"></div>
 <script src="./js/update-check.js"></script>
+<style>
+/* Keep the three top boxes the same height */
+@media screen and (min-width: 751px) {
+  #r_1.row { display: flex; }
+  #r_1.row > #r_1 { flex: 1; }
+  #r_1.row > .col-4 { display: flex; flex-direction: column; }
+  #r_1.row > .col-4 > .box { flex: 1; }
+}
+</style>
 <div id="reloadHome">
 
     <div id="r_1" class="row">
@@ -141,7 +150,8 @@ if (!isset($_SESSION["mikhmon"])) {
                     <?php
                     echo $_board_name." : " . $resource['board-name'] . "<br/>
                     ".$_model." : " . $routerboard['model'] . "<br/>
-                    Router OS : " . $resource['version'];
+                    Router OS : " . $resource['version'] . "<br/>
+                    Server PHP : " . PHP_VERSION;
                     ?>
                 </span>
               </div>

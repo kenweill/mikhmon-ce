@@ -23,6 +23,7 @@ if (!isset($_SESSION["mikhmon"])) {
       </div>
       <div class="card-body">
         <h3>MikhMon CE v<?= $_SESSION['v']; ?></h3>
+        <p>Server PHP : <?= PHP_VERSION; ?></p>
         <div id="update-notice" data-mode="about" data-current="<?= htmlspecialchars($_SESSION['v']); ?>"></div>
         <script src="./js/update-check.js"></script>
         <p>

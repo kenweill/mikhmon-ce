@@ -10,6 +10,7 @@ All notable changes to this project are documented here.
 ### ✨ Added
 - **Update notification** — The dashboard now shows a notice when a newer MikhMon CE release is available, with a link to it. It can be hidden until the next version
 - **About page** — Shows whether your installed version is up to date
+- **Dashboard and About page** — Show the PHP version of the server MikhMon is running on
 - The check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
 
 ---
