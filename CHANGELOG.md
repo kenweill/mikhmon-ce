@@ -16,7 +16,7 @@ All notable changes to this project are documented here.
 ### ✨ Improved
 - **Dashboard** — Uptime is shown in a shorter, readable format such as 3d 5h 12m, the same before and after auto-refresh
 - **Dashboard** — Router date and time are shown as December 29, 2026 1:03 AM
-- **Dashboard** — Free HDD is shown together with the total HDD size
+- **Dashboard** — Free memory and free HDD are shown together with their total sizes
 - **Dashboard** — Income box shows voucher counts as Today (0 sold) instead of 0vcr
 
 ---

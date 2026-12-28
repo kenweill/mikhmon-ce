@@ -101,7 +101,7 @@ include('../lang/'.$langid.'.php');
                 <span >
                     <?php
                     echo $_cpu_load." : " . $resource['cpu-load'] . "%<br/>
-                    ".$_free_memory." : " . formatBytes($resource['free-memory'], 2) . "<br/>
+                    ".$_free_memory." : " . formatBytes($resource['free-memory'], 2) . " / " . formatBytes($resource['total-memory'], 2) . "<br/>
                     ".$_free_hdd." : " . formatBytes($resource['free-hdd-space'], 2) . " / " . formatBytes($resource['total-hdd-space'], 2)
                     ?>
                 </span>
