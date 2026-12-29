@@ -5,7 +5,7 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
-> **In testing, not yet released. For normal use, download the latest release instead.**
+> In testing, not yet released. For normal use, download the latest release instead.
 
 ### ✨ Added
 - **Update notification** — The dashboard now shows a notice when a newer MikhMon CE release is available, with a link to it
@@ -156,7 +156,7 @@ All notable changes to this project are documented here.
 ---
 
 ## [1.0.0]
-> First stable public release of MikhMon CE — a community fork of MikhMon by [Laksamadi Guko](https://github.com/laksa19/mikhmonv3).
+> First stable public release of MikhMon CE — a community fork of MikhMon by Laksamadi Guko (github.com/laksa19/mikhmonv3).
 
 ### 🔧 Fixed — PHP 8.x Compatibility
 - `socket_set_timeout()` replaced with `stream_set_timeout()`
