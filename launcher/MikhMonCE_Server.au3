@@ -126,7 +126,7 @@ While 1
 
         Case $btnOpen
             If $iPID <> 0 Then
-                ShellExecute("http://" & $sServerIP & ":" & $iPort)
+                ShellExecute("http://localhost:" & $iPort)
             EndIf
 
         Case $btnChangePort
@@ -230,7 +230,7 @@ EndFunc
 
 Func _OpenBrowser()
     If $iPID <> 0 Then
-        ShellExecute("http://" & $sServerIP & ":" & $iPort)
+        ShellExecute("http://localhost:" & $iPort)
     Else
         MsgBox($MB_ICONINFORMATION, "MikhMon CE", "Server is not running. Please open the launcher and start the server first.")
     EndIf
@@ -249,9 +249,9 @@ EndFunc
 
 Func _GetLocalIP()
     Local $sIP = ""
-    Local $iPID2 = Run(@ComSpec & ' /c powershell -Command "(Get-NetIPAddress -AddressFamily IPv4 | Where-Object {$_.IPAddress -notlike ''127.*''} | Select-Object -First 1).IPAddress"', "", @SW_HIDE, 2)
+    Local $iPID2 = Run(@ComSpec & ' /c powershell -Command "$c = Get-NetIPConfiguration | Where-Object {$_.IPv4DefaultGateway} | Select-Object -First 1; if ($c) {$c.IPv4Address[0].IPAddress} else {(Get-NetIPAddress -AddressFamily IPv4 | Where-Object {$_.IPAddress -notlike ''127.*'' -and $_.IPAddress -notlike ''169.254.*''} | Select-Object -First 1).IPAddress}"', "", @SW_HIDE, 2)
     Local $iWait = 0
-    While ProcessExists($iPID2) And $iWait < 30
+    While ProcessExists($iPID2) And $iWait < 100
         Sleep(100)
         $iWait += 1
     Wend

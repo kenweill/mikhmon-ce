@@ -19,6 +19,9 @@ All notable changes to this project are documented here.
 - **Dashboard** — Free memory and free HDD are shown together with their total sizes
 - **Dashboard** — Income box shows voucher counts as Today (0 sold) instead of 0vcr
 
+### 🔧 Fixed
+- **Windows Bundle launcher** — Open MikhMon now opens localhost, and the displayed address no longer picks a 169.254 address from an unused network adapter
+
 ---
 
 ## [1.3.6] - 2026-12-24
