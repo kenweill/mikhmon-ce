@@ -181,8 +181,8 @@ All obfuscated JavaScript has been fully removed and replaced with clean, readab
 | ✅ | Remove tamper protection safely |
 | ✅ | Decouple branding logic from core system behavior |
 | ✅ | Achieve fully open-source structure where rebranding is safe |
+| ✅ | Version check system pointing to MikhMon CE GitHub releases |
 | ⏳ | RouterOS 7.x real-world testing and verification |
-| 🔲 | Version check system pointing to MikhMon CE GitHub releases |
 | 🔲 | Auto-update feature for easier upgrades |
 | 🔲 | Stronger password storage (hashed admin password, per-install key for router passwords) |
 

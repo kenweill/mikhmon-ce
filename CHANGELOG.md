@@ -3,22 +3,23 @@ All notable changes to this project are documented here.
 
 ---
 
-## [Unreleased]
+## [1.4.0] - 2026-12-29
 
-> In testing, not yet released. For normal use, download the latest release instead.
+> Update notifications, a clearer dashboard and Windows launcher 1.1.0.
 
 ### ✨ Added
-- **Update notification** — The dashboard now shows a notice when a newer MikhMon CE release is available, with a link to it
-- **About page** — Shows the same notice when a newer release is available
+- **Update notification** — The dashboard shows a notice when a newer MikhMon CE release is available, with a link to it
+- **About page** — Shows the same notice when a newer release is available, and now links to the website, mikhmonce.com
+- The update check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
 - **Dashboard** — Shows the PHP version of the server MikhMon is running on
-- The check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
-- **Windows Bundle launcher** — Version 1.1.0 shows its own version number, separate from the MikhMon CE version
+- **Windows Bundle launcher** — Shows its own version number (1.1.0), separate from the MikhMon CE version
 
 ### 🔄 Changed
 - **Dashboard** — Uptime is shown in a shorter, readable format such as 3d 5h 12m, the same before and after auto-refresh
 - **Dashboard** — Router date and time are shown as December 29, 2026 1:03 AM
 - **Dashboard** — Free memory and free HDD are shown together with their total sizes
 - **Dashboard** — Income box shows voucher counts as Today (0 sold) instead of 0vcr
+- **Dashboard** — The three top boxes stay the same height
 
 ### 🔧 Fixed
 - **Windows Bundle launcher** — The displayed address and Open MikhMon now use the active network adapter instead of a 169.254 address, falling back to localhost when no network is found
