@@ -126,7 +126,7 @@ While 1
 
         Case $btnOpen
             If $iPID <> 0 Then
-                ShellExecute("http://localhost:" & $iPort)
+                ShellExecute("http://" & $sServerIP & ":" & $iPort)
             EndIf
 
         Case $btnChangePort
@@ -230,7 +230,7 @@ EndFunc
 
 Func _OpenBrowser()
     If $iPID <> 0 Then
-        ShellExecute("http://localhost:" & $iPort)
+        ShellExecute("http://" & $sServerIP & ":" & $iPort)
     Else
         MsgBox($MB_ICONINFORMATION, "MikhMon CE", "Server is not running. Please open the launcher and start the server first.")
     EndIf

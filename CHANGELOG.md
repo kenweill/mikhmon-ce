@@ -20,7 +20,7 @@ All notable changes to this project are documented here.
 - **Dashboard** — Income box shows voucher counts as Today (0 sold) instead of 0vcr
 
 ### 🔧 Fixed
-- **Windows Bundle launcher** — Open MikhMon now opens localhost, and the displayed address no longer picks a 169.254 address from an unused network adapter
+- **Windows Bundle launcher** — The displayed address and Open MikhMon now use the active network adapter instead of a 169.254 address, falling back to localhost when no network is found
 
 ---
 
