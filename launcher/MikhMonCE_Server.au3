@@ -15,6 +15,8 @@
 ; ============================================================
 
 ; Global variables
+; Launcher version: change only when the launcher itself changes
+Global $sLauncherVersion = "1.1.0"
 Global $sScriptDir = @ScriptDir
 Global $sPhpDir = $sScriptDir & "\php"
 Global $sPhpExe = $sPhpDir & "\php.exe"
@@ -91,7 +93,7 @@ Global $btnChangePort = GUICtrlCreateButton("Change Port", 175, 158, 120, 24)
 GUICtrlCreateGroup("", -99, -99, 1, 1)
 
 ; Footer
-GUICtrlCreateLabel("MikhMon CE" & _GetVersion() & " - Community Edition (GPL v2)", 0, 215, 320, 18, $SS_CENTER)
+GUICtrlCreateLabel("MikhMon CE Launcher v" & $sLauncherVersion & " (GPL v2)", 0, 215, 320, 18, $SS_CENTER)
 GUICtrlSetFont(-1, 7, 400)
 GUICtrlSetColor(-1, 0x999999)
 
@@ -245,15 +247,6 @@ EndFunc
 Func _ExitApp()
     _StopServer()
     Exit
-EndFunc
-
-; Reads the installed version from mikhmon-ce\include\version.php
-; Returns " v1.2.3", or an empty string if it cannot be read
-Func _GetVersion()
-    Local $sText = FileRead($sMikhmonDir & "\include\version.php")
-    Local $aMatch = StringRegExp($sText, '"v"\]\s*=\s*"(\d+\.\d+\.\d+)', 1)
-    If @error Then Return ""
-    Return " v" & $aMatch[0]
 EndFunc
 
 Func _GetLocalIP()
