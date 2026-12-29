@@ -512,6 +512,10 @@
             .nav-links.open { display: flex; flex-direction: column; gap: 1rem; position: absolute; top: 56px; left: 0; right: 0; background: #fff; border-bottom: 1px solid #e5e7eb; padding: 1rem 2rem 1.25rem; }
             .nav-links.open .nav-cta { display: inline-block; }
         }
+        .shot { margin: 1.5rem 0 0; text-align: center; }
+        .shot img { max-width: 100%; height: auto; border: 1px solid #e5e7eb; border-radius: 8px; }
+        .shot figcaption { font-size: 0.85rem; color: #666; margin-top: 0.5rem; }
+        .shot-small img { width: 322px; }
     </style>
 </head>
 <body>
@@ -561,6 +565,22 @@
         <span class="badge">Windows Bundle</span>
     </div>
 </div>
+
+<!-- SCREENSHOTS -->
+<section class="section" id="screenshots">
+    <div class="container">
+        <div class="section-label">Preview</div>
+        <h2 class="section-title">See it in action</h2>
+        <figure class="shot">
+            <a href="screenshot-dashboard.png" target="_blank"><img src="screenshot-dashboard.png" width="1920" height="742" loading="lazy" alt="MikhMon CE dashboard with router details, hotspot users, traffic graph, income and hotspot log"></a>
+            <figcaption>Dashboard</figcaption>
+        </figure>
+        <figure class="shot shot-small">
+            <img src="screenshot-launcher.png" width="322" height="267" loading="lazy" alt="MikhMon CE Server launcher window for Windows">
+            <figcaption>Windows Bundle launcher</figcaption>
+        </figure>
+    </div>
+</section>
 
 <!-- FEATURES -->
 <div class="container">
