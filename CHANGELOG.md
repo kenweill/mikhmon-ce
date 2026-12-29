@@ -1,6 +1,8 @@
 # 📋 Changelog — MikhMon CE
 All notable changes to this project are documented here.
 
+> Before upgrading any version: keep your include/config.php. If you customised your voucher templates, also back up the voucher/template*.php files and your logo in img/ before replacing files.
+
 ---
 
 ## [1.4.0] - 2026-12-29
@@ -23,9 +25,6 @@ All notable changes to this project are documented here.
 
 ### 🔧 Fixed
 - **Windows Bundle launcher** — The displayed address and Open MikhMon now use the active network adapter instead of a 169.254 address, falling back to localhost when no network is found
-
-### 📝 Notes
-- Upgrading: keep your include/config.php. If you customised your voucher templates, also back up the voucher/template*.php files and your logo in img/ before replacing files
 
 ---
 
