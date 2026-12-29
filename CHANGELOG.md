@@ -12,6 +12,7 @@ All notable changes to this project are documented here.
 - **About page** — Shows the same notice when a newer release is available
 - **Dashboard** — Shows the PHP version of the server MikhMon is running on
 - The check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
+- **Windows Bundle launcher** — Shows the installed MikhMon CE version
 
 ### 🔄 Changed
 - **Dashboard** — Uptime is shown in a shorter, readable format such as 3d 5h 12m, the same before and after auto-refresh
