@@ -13,7 +13,7 @@ All notable changes to this project are documented here.
 - **Dashboard** — Shows the PHP version of the server MikhMon is running on
 - The check runs in your browser, at most once a day on the dashboard, and MikhMon keeps working normally without internet
 
-### ✨ Improved
+### 🔄 Changed
 - **Dashboard** — Uptime is shown in a shorter, readable format such as 3d 5h 12m, the same before and after auto-refresh
 - **Dashboard** — Router date and time are shown as December 29, 2026 1:03 AM
 - **Dashboard** — Free memory and free HDD are shown together with their total sizes
@@ -23,7 +23,7 @@ All notable changes to this project are documented here.
 
 ## [1.3.6] - 2026-12-24
 
-### ✨ Improved
+### 🔄 Changed
 - **Windows Bundle** — Updated bundled PHP from 8.3.31 to 8.3.38, which includes security fixes
 
 ### 🔧 Fixed
@@ -76,7 +76,7 @@ All notable changes to this project are documented here.
 - **`settings/settings.php`** — Added `placeholder="e.g. Rp, Php, USD"` to the Currency input field so users know the expected format when adding a new router
 - **`include/menu.php`** — Fixed wrong sidebar menu showing on the Add Router page. Dashboard, Session Settings, Upload Logo, and Template Editor were appearing before any router was saved. Two root causes: (1) `$session == "new"` never matched `new-XXXX` — fixed using `explode("-", $session)[0] == "new"`; (2) same stale check in the active-state block higher up in the file — fixed the same way
 
-### 🔍 Investigated & Dropped
+### 📝 Notes
 - **`hotspot/users.php`** — Attempted to fix a zero-user redirect: when filtering by a profile with no users, the page showed an empty table. A redirect back to all-users was added (`window.location` when `$counttuser == 0`). Two issues found during implementation: (1) `$counttuser` is an array from the RouterOS `count-only` API, not an integer, so the original comparison always failed; (2) after correcting the comparison and adding a `$prof` guard, testing revealed the redirect caused a regression — selecting an empty profile opened a different profile instead of redirecting cleanly. The empty table behavior is acceptable UX and the fix was fully reverted. **Do not attempt this fix again without first resolving how `$counttuser` is populated and why the profile context is lost during redirect.**
 
 ---
@@ -99,18 +99,18 @@ All notable changes to this project are documented here.
 ## [1.3.0]
 > Full deobfuscation release — MikhMon CE is now completely open source with no hidden code.
 
-### 🔧 Fixed — Deobfuscation Complete
+### 🔄 Changed — Deobfuscation Complete
 - Removed all obfuscated JavaScript (`_0x` variables) across the entire codebase
 - All code is now clean, readable, and fully open source compliant
 
-### 🗑️ Removed
+### 🧹 Removed
 - **Brand tamper check** (`_0x8202`) from `js/mikhmon.js` — original code destroyed the page if brand name was changed. Removed as MikhMon CE is GPL v2 licensed and rebranding is permitted
 - **Brand tamper check** (`_0x8202`) from `settings/settings.php` — same check on settings page load. Removed for same reason
 - **Domain whitelist restriction** (`_0x1d39`) from `settings/settings.php` — original code only allowed ping test on `xban.xyz`, `logam.id`, `minis.id`. Removed so ping test works on all domains
 - **Anti-piracy alert** from `settings/vouchereditor.php` — `"Mikhmon bajakan! :)"` alert on voucher editor. Removed as it was not real security — PHP session check already handles authentication
 - **Original MikhMon version check** from `settings/sessions.php` — removed check that fetched version from original MikhMon GitHub repo
 
-### ✨ Improved
+### 🔄 Changed
 - **Ping test** now works on all domains and local installations
 - **Session name validator** (`_0xdf1e`) deobfuscated and updated — reserved names now include `mikhmon-ce` variants
 - **Highcharts tooltip** (`_0x2f7f`) in `traffic/trafficmonitor.php` and `dashboard/home.php` deobfuscated — tooltip now shows `MikhMon CE Traffic Monitor`
@@ -119,7 +119,7 @@ All notable changes to this project are documented here.
 - **CodeMirror editor init** (`_0x5b73`) in `settings/vouchereditor.php` deobfuscated
 - **idleTimer()** in `js/mikhmon.js` rewritten cleanly — session timeout functionality fully preserved
 
-### 🏷️ Branding
+### 🔄 Changed — Branding
 - All `MIKHMON` references in codebase updated to `MikhMon CE`
 - `Mikhmon Traffic Monitor` tooltip updated to `MikhMon CE Traffic Monitor`
 
@@ -127,17 +127,15 @@ All notable changes to this project are documented here.
 
 ## [1.2.0]
 
-### 🚀 New
+### ✨ Added
 - New MikhMon CE branded server launcher (`MikhMonCE_Server.exe`) built with AutoIt — open source and community maintainable
 - Launcher source code available in `launcher/` folder for transparency and contributions
 - Added `launcher/README.md` with compilation instructions
 
-### ✨ Improved
+### 🔄 Changed
 - PHP updates no longer require file renaming — just extract the new PHP zip and go
 - Server auto-starts on launch and minimizes to system tray when closed
 - Tray icon with right-click menu: Show, Open MikhMon, Stop Server, Exit
-
-### 🔄 Changed
 - Replaced original `MikhmonServer.exe` with new branded `MikhMonCE_Server.exe`
 - Windows Bundle now uses standard `php.exe` instead of renamed `m-php.exe`
 
@@ -145,7 +143,7 @@ All notable changes to this project are documented here.
 
 ## [1.1.0]
 
-### 🚀 New
+### ✨ Added
 - Windows Bundle (`MikhMonCE-Windows-v1.1.zip`) — includes everything needed for Windows users
 - Bundled PHP 8.3 built-in server — no Laragon, XAMPP, or any other software needed
 - Pre-configured `php.ini` with all required extensions enabled for MikhMon CE
@@ -168,14 +166,14 @@ All notable changes to this project are documented here.
 - Deprecated string interpolation fixed across multiple files (`"$arr[$i]"` → `"{$arr[$i]}"`)
 - `var` class properties changed to `public`
 
-### ✨ Improved — RouterOS 7.x Compatibility
+### 🔄 Changed — RouterOS 7.x Compatibility
 - Added automatic ROS6/ROS7 date format detection (`apr/08/2026` vs `2026-04-08`)
 - Added automatic ROS6/ROS7 duration format detection (`3h15m` vs `03:15:00`)
 - Updated profile on-login scripts for ROS7 scheduler compatibility
 - Updated background scheduler to parse both ROS6 and ROS7 date formats
 - All uptime and session-time displays work correctly on both ROS versions
 
-### 🏷️ Branding
+### 🔄 Changed — Branding
 - Rebranded to MikhMon CE (Community Edition)
 - Updated About page with credits and changelog
 - Default login: `admin` / `admin` — change immediately after first login
