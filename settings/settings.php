@@ -46,6 +46,14 @@ if (!isset($_SESSION["mikhmon"])) {
     $sidleto = ($_POST['idleto']);
 
     $sesname = preg_replace('/[^a-z0-9]/', '', strtolower($_POST['sessname']));
+
+    // config.php stores values in single-quoted strings: an apostrophe or backslash would corrupt it
+    $unsafe = array("'", "\\");
+    $siphost = str_replace($unsafe, "", $siphost);
+    $suserhost = str_replace($unsafe, "", $suserhost);
+    $shotspotname = str_replace($unsafe, "", $shotspotname);
+    $sdnsname = str_replace($unsafe, "", $sdnsname);
+    $scurrency = str_replace($unsafe, "", $scurrency);
     $slivereport = ($_POST['livereport']);
 
     if (explode("-", $session)[0] == "new") {
@@ -133,16 +141,16 @@ if (!isset($_SESSION["mikhmon"])) {
         	     <div class="card-body">
 				<table class="table table-sm">
 					<tr>
-	  					<td class="align-middle">IP MikroTik </td><td><input class="form-control" type="text" size="15" name="ipmik" title="IP MikroTik / IP Cloud MikroTik" value="<?= $iphost; ?>" required="1"/></td>
+	  					<td class="align-middle">IP MikroTik </td><td><input class="form-control" type="text" size="15" name="ipmik" title="IP MikroTik / IP Cloud MikroTik" value="<?= htmlspecialchars($iphost); ?>" required="1"/></td>
 					</tr>
 					<tr>
-						<td class="align-middle">Username  </td><td><input class="form-control" id="usermk" type="text" size="10" name="usermik" title="User MikroTik" value="<?= $userhost; ?>" required="1"/></td>
+						<td class="align-middle">Username  </td><td><input class="form-control" id="usermk" type="text" size="10" name="usermik" title="User MikroTik" value="<?= htmlspecialchars($userhost); ?>" required="1"/></td>
 					</tr>
 					<tr>
 						<td class="align-middle">Password  </td><td>
 							<div class="input-group">
 								<div class="input-group-11 col-box-10">
-        						<input class="group-item group-item-l" id="passmk" type="password" name="passmik" title="Password MikroTik" value="<?= decrypt($passwdhost); ?>" required="1"/>
+        						<input class="group-item group-item-l" id="passmk" type="password" name="passmik" title="Password MikroTik" value="<?= htmlspecialchars(decrypt($passwdhost)); ?>" required="1"/>
         						</div>
             					<div class="input-group-1 col-box-2">
             						<div class="group-item group-item-r pd-2p5 text-center align-middle">
@@ -185,13 +193,13 @@ if (!isset($_SESSION["mikhmon"])) {
     <div class="card-body">    
 	<table class="table table-sm">
 	<tr>
-	<td class="align-middle"><?= $_hotspot_name ?>  </td><td><input class="form-control" type="text" size="15" maxlength="50" name="hotspotname" title="Hotspot Name" value="<?= $hotspotname; ?>" required="1"/></td>
+	<td class="align-middle"><?= $_hotspot_name ?>  </td><td><input class="form-control" type="text" size="15" maxlength="50" name="hotspotname" title="Hotspot Name" value="<?= htmlspecialchars($hotspotname); ?>" required="1"/></td>
 	</tr>
 	<tr>
-	<td class="align-middle"><?= $_dns_name ?>  </td><td><input class="form-control" type="text" size="15" maxlength="500" name="dnsname" title="DNS Name [IP->Hotspot->Server Profiles->DNS Name]" value="<?= $dnsname; ?>" required="1"/></td>
+	<td class="align-middle"><?= $_dns_name ?>  </td><td><input class="form-control" type="text" size="15" maxlength="500" name="dnsname" title="DNS Name [IP->Hotspot->Server Profiles->DNS Name]" value="<?= htmlspecialchars($dnsname); ?>" required="1"/></td>
 	</tr>
 	<tr>
-	<td class="align-middle"><?= $_currency ?>  </td><td><input class="form-control" type="text" size="3" maxlength="4" name="currency" title="currency" value="<?= $currency; ?>" placeholder="e.g. Rp, Php, USD" required="1"/></td>
+	<td class="align-middle"><?= $_currency ?>  </td><td><input class="form-control" type="text" size="3" maxlength="4" name="currency" title="currency" value="<?= htmlspecialchars($currency); ?>" placeholder="e.g. Rp, Php, USD" required="1"/></td>
 	</tr>
 	<tr> 
 	<td class="align-middle"><?= $_auto_reload ?></td><td>

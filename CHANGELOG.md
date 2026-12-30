@@ -5,6 +5,16 @@ All notable changes to this project are documented here.
 
 ---
 
+## [1.4.2] - 2026-12-30
+
+> Fixes a settings problem that could stop MikhMon from loading.
+
+### 🔧 Fixed
+- **Settings** — An apostrophe or backslash in the hotspot name, DNS name, currency, router address or a username could corrupt include/config.php and stop MikhMon from loading. These two characters are now removed when saving
+- **Settings** — Text containing double quotes is no longer cut off when the settings page is reopened
+
+---
+
 ## [1.4.1] - 2026-12-30
 
 > Security update for the public status pages. Upgrading is recommended for all users.

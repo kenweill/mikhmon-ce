@@ -27,7 +27,8 @@ if (!isset($_SESSION["mikhmon"])) {
 
   if (isset($_POST['save'])) {
 
-    $suseradm = ($_POST['useradm']);
+    // an apostrophe or backslash would corrupt config.php
+    $suseradm = str_replace(array("'", "\\"), "", $_POST['useradm']);
     $spassadm = encrypt($_POST['passadm']);
     $logobt = ($_POST['logobt']);
     $qrbt = ($_POST['qrbt']);
@@ -125,14 +126,14 @@ if (!isset($_SESSION["mikhmon"])) {
             <div class="card-body">
       <table class="table table-sm">
         <tr>
-          <td class="align-middle"><?= $_user_name ?> </td><td><input class="form-control" id="useradm" type="text" size="10" name="useradm" title="User Admin" value="<?= $useradm; ?>" required="1"/></td>
+          <td class="align-middle"><?= $_user_name ?> </td><td><input class="form-control" id="useradm" type="text" size="10" name="useradm" title="User Admin" value="<?= htmlspecialchars($useradm); ?>" required="1"/></td>
         </tr>
         <tr>
           <td class="align-middle"><?= $_password ?> </td>
           <td>
           <div class="input-group">
           <div class="input-group-11 col-box-10">
-                <input class="group-item group-item-l" id="passadm" type="password" size="10" name="passadm" title="Password Admin" value="<?= decrypt($passadm); ?>" required="1"/>
+                <input class="group-item group-item-l" id="passadm" type="password" size="10" name="passadm" title="Password Admin" value="<?= htmlspecialchars(decrypt($passadm)); ?>" required="1"/>
               </div>
                 <div class="input-group-1 col-box-2">
                   <div class="group-item group-item-r pd-2p5 text-center align-middle">

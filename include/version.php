@@ -2,5 +2,5 @@
 if (!isset($_SESSION["mikhmon"])) {
     header("Location:../admin.php?id=login");
   } else {
-        $_SESSION["v"] = "1.4.1 (Based on MikhMon 3.20)";
+        $_SESSION["v"] = "1.4.2 (Based on MikhMon 3.20)";
     }
