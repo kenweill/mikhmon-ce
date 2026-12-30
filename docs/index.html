@@ -13,7 +13,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="https://raw.githubusercontent.com/kenweill/mikhmon-ce/main/img/favicon.png">
+    <link rel="icon" href="favicon.png">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
@@ -515,6 +515,9 @@
         .shot img { max-width: 100%; height: auto; border: 1px solid #e5e7eb; border-radius: 8px; }
         .shot figcaption { font-size: 0.85rem; color: #666; margin-top: 0.5rem; }
         .shot-small img { width: 322px; }
+        .guide-list li { display: block; position: relative; padding-left: 1.5rem; }
+        .guide-list li .arrow { position: absolute; left: 0; }
+        .guide-list code { overflow-wrap: anywhere; }
     </style>
 </head>
 <body>
@@ -534,7 +537,7 @@
 
 <!-- HERO -->
 <div class="hero">
-    <img src="https://raw.githubusercontent.com/kenweill/mikhmon-ce/main/launcher/mikhmon-ce-icon.png"
+    <img src="logo.png"
          alt="MikhMon CE Logo" class="hero-logo"
          onerror="this.style.display='none'">
     <h1>MikhMon <span style="color: #ff3131;">CE</span></h1>
@@ -631,8 +634,8 @@
             </div>
             <div class="feature-card">
                 <div class="feature-icon">&#128030;</div>
-                <h3>PHP 8.x Compatible</h3>
-                <p>Deprecated functions updated for modern PHP. Works with PHP 8.0 to 8.5, tested on 8.3.</p>
+                <h3>PHP 8 Compatible</h3>
+                <p>Deprecated functions updated for modern PHP. Works with PHP 8.0 to 8.6. Router tested on 8.3.</p>
             </div>
         </div>
     </section>
@@ -846,8 +849,25 @@
                 <li><span class="arrow">&rarr;</span> Click <strong>Save</strong></li>
             </ul>
             <div class="alert alert-warning">
-                <div><strong>Before updating MikhMon CE:</strong> Always back up <code>include/config.php</code> before replacing files with a new release. This file stores your credentials and will be overwritten if not backed up.</div>
+                <div><strong>Before updating MikhMon CE:</strong> Back up your settings, voucher templates and logo. See <a href="#update">Updating MikhMon CE</a>.</div>
             </div>
+        </div>
+
+        <!-- Updating -->
+        <div class="guide-card" id="update">
+            <div class="guide-header">
+                <h3>Updating MikhMon CE</h3>
+            </div>
+            <p>Replacing files with a new release overwrites your settings and custom designs, so back them up first.</p>
+            <ul class="guide-list">
+                <li><span class="arrow">&rarr;</span> Back up <code>include/config.php</code> (your login and router settings)</li>
+                <li><span class="arrow">&rarr;</span> Back up <code>voucher/template*.php</code> if you customised your vouchers</li>
+                <li><span class="arrow">&rarr;</span> Back up your logo files in <code>img/</code></li>
+                <li><span class="arrow">&rarr;</span> Download the new version from the <a href="https://github.com/kenweill/mikhmon-ce/releases" target="_blank">releases page</a></li>
+                <li><span class="arrow">&rarr;</span> <strong>Standard:</strong> copy the new files over your <code>mikhmon-ce</code> folder</li>
+                <li><span class="arrow">&rarr;</span> <strong>Windows Bundle:</strong> exit the launcher and extract the new bundle to a new folder</li>
+                <li><span class="arrow">&rarr;</span> Copy your backups into the same places, then press Ctrl+F5 in your browser</li>
+            </ul>
         </div>
 
         <!-- Guide 4 -->
