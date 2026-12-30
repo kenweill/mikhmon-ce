@@ -5,6 +5,20 @@ All notable changes to this project are documented here.
 
 ---
 
+## [1.4.1] - 2026-12-30
+
+> Security update for the public status pages. Upgrading is recommended for all users.
+
+### 🔒 Security
+- **Script injection on the public status pages** — Fixed in status/index.php and status/status.php
+  - What was wrong: the voucher code typed into the check form, or placed in the page address, was shown on the page without being cleaned. These pages need no login
+  - Why it matters: someone could craft a link or form that runs their own script in your browser. If you are logged in to MikhMon in that browser, the script could act as you, such as viewing or changing your hotspot users and settings
+  - Who is most at risk: installations reachable by others, such as hotspot customers on the same network, port forwarding or a public server. Running locally lowers the risk but does not remove it, since a malicious link opens in your own browser
+  - What changed: that text is now always displayed as plain text. Normal voucher checks work as before
+  - Origin: inherited from the original MikhMon. It does not show up in normal use, which is why it went unnoticed
+
+---
+
 ## [1.4.0] - 2026-12-29
 
 > Update notifications, a clearer dashboard and Windows launcher 1.1.0.

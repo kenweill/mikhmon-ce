@@ -120,9 +120,9 @@ if (isset($_POST['nama'])) {
 	}
   
 	if ($user == "" || (substr($exp,3,1) != "/" && substr($exp,6,1) != "/")) {
-		echo "<h3 class='text-center'>User <i style='color:#008CCA;'>$name</i> $title[9]</h3>";
+		echo "<h3 class='text-center'>User <i style='color:#008CCA;'>" . htmlspecialchars($name) . "</i> $title[9]</h3>";
 	} elseif ($limitup == "1s" || $uptime == $limitup || $getbyteo == $limitbyte) {
-		echo "<h3 class='text-center'>User <i style='color:#008CCA;'>$name</i> $title[10]</h3>";
+		echo "<h3 class='text-center'>User <i style='color:#008CCA;'>" . htmlspecialchars($name) . "</i> $title[10]</h3>";
 	}
 	if ($user == "" || (substr($exp,3,1) != "/" && substr($exp,6,1) != "/")) {
 	} else {
