@@ -211,7 +211,7 @@ See [CHANGELOG.md](CHANGELOG.md) for full version history.
 - 🌐 **Website** - [mikhmonce.com](https://mikhmonce.com)
 - **Original MikhMon** - [Laksamadi Guko](https://github.com/laksa19/mikhmonv3)
 - **ROS7 community workaround** - [Vanz J Tutorials](https://www.youtube.com/c/VanzJTutorials)
-- **MikhMon CE** - Maintained by the community
+- **MikhMon CE** - Maintained by KenWeiLL
 
 ---
 

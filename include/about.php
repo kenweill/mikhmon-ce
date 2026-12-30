@@ -31,7 +31,7 @@ if (!isset($_SESSION["mikhmon"])) {
         </p>
         <p>
         <ul>
-          <li>Fork Maintainer : Community</li>
+          <li>Maintainer : KenWeiLL</li>
           <li>Original Author : <a href="https://github.com/laksa19" target="_blank">Laksamadi Guko</a></li>
           <li>Licence : <a href="https://github.com/laksa19/mikhmonv3/blob/master/LICENSE" target="_blank">GPLv2</a></li>
           <li>Original MikhMon : <a href="https://github.com/laksa19/mikhmonv3" target="_blank">github.com/laksa19/mikhmonv3</a></li>
@@ -46,7 +46,7 @@ if (!isset($_SESSION["mikhmon"])) {
           Requires PHP 8.0 or higher.
         </p>
         <div>
-          <i>Original MikhMon &copy; 2018 Laksamadi Guko &mdash; MikhMon CE &copy; <?= date('Y'); ?> Community</i>
+          <i>Original MikhMon &copy; 2018 Laksamadi Guko &mdash; MikhMon CE &copy; <?= date('Y'); ?> KenWeiLL</i>
         </div>
       </div>
     </div>
